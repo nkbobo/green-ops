@@ -929,7 +929,7 @@ textarea.small{min-height:80px}
 
   /* ---------- data: saved on this device, synced to a private GitHub repo ---------- */
   const KEY='greenops-v1', META='greenops-meta';
-  const REPO='nmoscareply/green-ops-dati', FILE='data.json', BRANCH='main';
+  const REPO='nkbobo/green-ops-dati', FILE='data.json', BRANCH='main';
   function readMeta(){ try{ return JSON.parse(localStorage.getItem(META)||'{}')||{}; }catch(e){ return {}; } }
   function writeMeta(m){ try{ localStorage.setItem(META,JSON.stringify(Object.assign(readMeta(),m))); }catch(e){} }
   const cp=o=>JSON.parse(JSON.stringify(o));
